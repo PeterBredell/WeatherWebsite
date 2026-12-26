@@ -1,7 +1,7 @@
 function getWeather() {
     const city = document.getElementById('cityInput').value.trim().toLowerCase();
     const key = ""; //Enter api key here
-    let url = "http://api.weatherapi.com/v1/current.json?key=" + key + "&q=" + city + "&aqi=no";
+    let url = "https://api.weatherapi.com/v1/current.json?key=" + key + "&q=" + city + "&aqi=no";
     const infoDiv = document.getElementById('weatherInfo');
 
     if (city.length === 0) {

@@ -1,26 +1,23 @@
-# Description
-A web app to fetch and display real-time weather data for any location.
+# Weather Website
 
-## Live <a href="https://peterbredell.github.io/WeatherWebsite/">Demo</a>:
-Please note that the website will currently have no functionality because the API can't be kept on a public github. (Perhaps I will host it on a more private service later on)
+A small web page that shows the current weather for a city, using [WeatherAPI](https://www.weatherapi.com/). Built with plain HTML, CSS and JavaScript.
 
-## How to Run
-- **Clone the repo**: `git clone https://github.com/PeterBredell/WeatherWebsite`
-- **Open locally**: Drag `index.html` into a browser or use a local server (e.g., `live-server` in VS Code).
-- **API Key**: Sign up at [OpenWeatherMap](https://openweathermap.org/), get a free API key, and add it to `script.js` (e.g., `const key = "your-key-here";`).
+It shows the conditions, the temperature and the "feels like" temperature.
 
-## Demo
-Enter a city name, hit search, and see the latest weather—temp!
+## Run locally
 
-## What I Learned and practiced
-While building this Weather Web App, I leveled up my skills in web development and APIs. Here’s what I picked up:
+1. Clone the repository:
 
-- **HTML/CSS**: Structured and styled a clean, responsive interface for weather info.
-- **JavaScript**: Wrote dynamic code to fetch and display data from a weather API.
-- **API Integration**: Connected to a public API (e.g., OpenWeatherMap) to pull real-time weather data.
-- **Asynchronous Programming**: Used `fetch()` and promises/async-await to handle API requests smoothly.
-- **DOM Manipulation**: Updated the webpage live with weather details like temp and conditions.
-- **Web Development Workflow**: Managed files, tested locally, and deployed to GitHub.
-- **Portfolio Mindset**: Built a practical app that shows off my coding chops and problem-solving.
+   ```bash
+   git clone https://github.com/PeterBredell/WeatherWebsite.git
+   cd WeatherWebsite
+   ```
 
-This project blended front-end skills with real-world data—perfect prep for bigger web challenges!
+2. Get a free API key from [WeatherAPI](https://www.weatherapi.com/) and set it as `key` in `script.js`. Do not commit the key.
+3. Start a local server and open <http://localhost:8000>:
+
+   ```bash
+   python -m http.server 8000
+   ```
+
+The [hosted page](https://peterbredell.github.io/WeatherWebsite/) shows the layout only. It cannot fetch weather because the API key is not published.

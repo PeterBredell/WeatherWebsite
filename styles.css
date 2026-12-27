@@ -1,18 +1,12 @@
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-image: url('background.jpg');
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-size: cover;
-    background-position: center;
+    background: #1e1e2e url('background.jpg') center / cover no-repeat fixed;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     margin: 0;
-    transition: background-image 0.5s ease, background-color 0.5s ease, color 0.5s ease;
     color: #cdd6f4;
-    background-color: #1e1e2e;
 }
 
 .container {
@@ -23,165 +17,76 @@ body {
     text-align: center;
     width: 450px;
     max-width: 90%;
-    min-height: 300px;
-    overflow: hidden;
     box-sizing: border-box;
 }
 
 h1 {
     font-size: 2.5em;
-    margin-bottom: 0.5em;
+    margin: 0 0 0.5em;
     color: #cba6f7;
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
 }
 
-.input-section {
-    margin-bottom: 25px;
-}
 .input-group {
-  display: flex;
-  width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
 }
 
-input[type="text"] {
+input {
+    flex: 1 1 180px;
+    min-width: 0;
     padding: 12px 15px;
-    border: 1px solid #44475a;
+    border: 1px solid #6c7086;
     border-radius: 6px;
-    font-size: 1em;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    flex-grow: 1;
+    font: inherit;
     background-color: #272a3b;
-    color: #cdd6f4;
+    color: inherit;
 }
 
-input[type="text"]:focus {
-    border-color: #cba6f7;
-    box-shadow: 0 0 0 0.2rem rgba(203, 166, 247, 0.25);
-    outline: none;
+input::placeholder {
+    color: #a6adc8;
 }
 
-#searchButton {
+button {
+    flex: 1 0 auto;
     padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font: inherit;
     background-color: #cba6f7;
     color: #272a3b;
-    border: none;
     cursor: pointer;
-    font-size: 1em;
-    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.1s ease;
-    white-space: nowrap;
-    border-top-left-radius: 5px;
-    border-bottom-left-radius: 5px;
-    border-top-right-radius: 5px;
-    border-bottom-right-radius: 5px;
-    margin-left: -1px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
-#searchButton:hover {
+button:hover {
     background-color: #b77ee0;
-    transform: scale(1.02);
-}
-#searchButton:active{
-        transform: scale(1);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
 }
 
-.weather-info {
-    margin-top: 30px;
+:focus-visible {
+    outline: 3px solid #f5c2e7;
+    outline-offset: 2px;
 }
 
-#currentWeather p {
-    margin: 5px 0;
-    font-size: 1.1em;
+#weatherInfo {
+    min-height: 170px;
+    margin-top: 24px;
 }
 
-#weatherIcon {
-    display: none; 
+.condition {
+    font-size: 2rem;
+    margin: 8px 0;
 }
 
-#loading, #error {
-    margin-top: 15px;
-    font-size: 1em;
-}
-
-#error {
+.error {
     color: #f7768e;
 }
 
-#forecast {
-    display: flex;
-    justify-content: space-around;
-    margin-top: 30px;
-    flex-wrap: wrap;
+footer {
+    font-size: 0.85em;
+    color: #a6adc8;
 }
 
-.forecast-item {
-    background-color: rgba(39, 42, 59, 0.85);
-    border: 1px solid #44475a;
-    padding: 15px;
-    border-radius: 8px;
-    text-align: center;
-    min-width: 100px;
-    margin: 5px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-    transition: transform 0.2s ease;
-}
-
-.forecast-item:hover {
-    transform: translateY(-3px);
-}
-
-.forecast-item img {
-    width: 45px;
-    height: 45px;
-    margin-bottom: 5px;
-    display: none;
-}
-
-.forecast-item p {
-    margin: 3px 0;
-    font-size: 0.9em;
-}
-
-@media (max-width: 768px) {
-    .container {
-        width: 95%;
-        padding: 20px;
-    }
-
-   #forecast {
-       justify-content: center;
-   }
-    .forecast-item{
-       min-width: calc(50% - 10px);
-    }
-
-}
-.button-section {
-    display: flex;
-    justify-content: space-between;
-    gap: 8px;
-    width: 100%;
-    margin-top: 10px;
-}
-
-h2 {
-    font-size: 1.8em;
-    margin-bottom: 1em;
-    color: #333;
-}
-#locationButton {
-    background-color: #28a745;
-}
-
-#locationButton:hover {
-    background-color: #1f8838;
-}
-
-#unitToggle {
-    background-color: #6c757d;
-}
-
-#unitToggle:hover {
-    background-color: #5a6268;
+a {
+    color: #cba6f7;
 }
